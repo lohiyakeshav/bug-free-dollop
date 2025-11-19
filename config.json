@@ -1,3 +1,3 @@
 {
-  "backend_url": "https://your-new-backend.com/api"
+  "backend_url": "http://qskipper-api-alb-1688392399.ap-south-1.elb.amazonaws.com/"
 }
